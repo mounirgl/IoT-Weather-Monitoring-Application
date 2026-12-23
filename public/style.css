@@ -1,0 +1,283 @@
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   BODY
+================================= */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f2f5f9;
+
+    color: #333;
+
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+
+    background: #1769aa;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+header p {
+
+    margin-top: 10px;
+
+}
+
+
+/* =================================
+   MAIN CONTAINER
+================================= */
+
+main {
+
+    width: 90%;
+
+    max-width: 1000px;
+
+    margin: 30px auto;
+
+}
+
+
+/* =================================
+   DASHBOARD
+================================= */
+
+.dashboard {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+}
+
+
+/* =================================
+   WEATHER CARDS
+================================= */
+
+.card {
+
+    background: white;
+
+    padding: 30px;
+
+    width: 50%;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px #ccc;
+
+}
+
+.card p {
+
+    font-size: 35px;
+
+    color: #1769aa;
+
+    margin-top: 15px;
+
+}
+
+
+/* =================================
+   ACTIONS
+================================= */
+
+.actions {
+
+    text-align: center;
+
+    margin: 30px;
+
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+button {
+
+    background: #1769aa;
+
+    color: white;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background: #0d4775;
+
+}
+
+button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* DELETE BUTTON */
+
+.deleteBtn {
+
+    background: #d93025;
+
+    padding: 7px 12px;
+
+}
+
+.deleteBtn:hover {
+
+    background: #a91f18;
+
+}
+
+
+/* =================================
+   HISTORY
+================================= */
+
+.history {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    overflow-x: auto;
+
+}
+
+.history h2 {
+
+    margin-bottom: 20px;
+
+}
+
+
+/* =================================
+   TABLE
+================================= */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+th, td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid #ddd;
+
+    text-align: center;
+
+}
+
+th {
+
+    background: #1769aa;
+
+    color: white;
+
+}
+
+
+/* =================================
+   MESSAGE
+================================= */
+
+#message {
+
+    margin-top: 15px;
+
+    color: #1769aa;
+
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 30px;
+
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .dashboard {
+
+        flex-direction: column;
+
+    }
+
+    .card {
+
+        width: 100%;
+
+    }
+
+    main {
+
+        width: 95%;
+
+    }
+
+}

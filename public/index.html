@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>IoT Weather Monitoring System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>IoT Weather Monitoring System</h1>
+
+        <p>Temperature and Humidity Collection System</p>
+
+    </header>
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <!-- Current Weather -->
+
+        <section class="dashboard">
+
+            <div class="card">
+
+                <h2>Temperature</h2>
+
+                <p id="temperature">-- °C</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h2>Humidity</h2>
+
+                <p id="humidity">-- %</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Fetch Now Button -->
+
+        <section class="actions">
+
+            <button id="fetchBtn">
+
+                Fetch Now
+
+            </button>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+
+        <!-- Historical Readings -->
+
+        <section class="history">
+
+            <h2>Last 24 Hours Readings</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Temperature</th>
+
+                        <th>Humidity</th>
+
+                        <th>Timestamp</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="readingsTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>IoT Weather Monitoring Project</p>
+
+        <p>Master 2 - Networks and Telecommunications</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
