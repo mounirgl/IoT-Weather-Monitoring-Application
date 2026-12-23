@@ -45,7 +45,20 @@ async function fetchWeather() {
 
     } catch (error) {
 
-        console.error("Weather API Error:", error.message);
+        // Display detailed API error information
+        if (error.response) {
+
+            console.error("Weather API Error:", {
+                status: error.response.status,
+                data: error.response.data,
+                retryAfter: error.response.headers["retry-after"]
+            });
+
+        } else {
+
+            console.error("Weather API Error:", error.message);
+
+        }
 
         throw error;
     }
